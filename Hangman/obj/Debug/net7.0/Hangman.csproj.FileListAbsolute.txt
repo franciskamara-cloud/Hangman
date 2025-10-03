@@ -1,0 +1,15 @@
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/bin/Debug/net7.0/Hangman
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/bin/Debug/net7.0/Hangman.deps.json
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/bin/Debug/net7.0/Hangman.runtimeconfig.json
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/bin/Debug/net7.0/Hangman.dll
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/bin/Debug/net7.0/Hangman.pdb
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/obj/Debug/net7.0/Hangman.csproj.AssemblyReference.cache
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/obj/Debug/net7.0/Hangman.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/obj/Debug/net7.0/Hangman.AssemblyInfoInputs.cache
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/obj/Debug/net7.0/Hangman.AssemblyInfo.cs
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/obj/Debug/net7.0/Hangman.csproj.CoreCompileInputs.cache
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/obj/Debug/net7.0/Hangman.dll
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/obj/Debug/net7.0/refint/Hangman.dll
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/obj/Debug/net7.0/Hangman.pdb
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/obj/Debug/net7.0/Hangman.genruntimeconfig.cache
+/Users/user/Projects/Find Cost of Tile to Cover W x L Floor/Hangman/obj/Debug/net7.0/ref/Hangman.dll
